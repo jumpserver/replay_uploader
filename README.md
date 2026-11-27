@@ -54,3 +54,9 @@ key 的值是 base64 之后的结果，例如通过查看组件的key：`9b918f9
 然后 base64 得到 `OWI5MThmOTktMjliNS00ZTk5LThjNGQtYWFiYTE5MjcxMTExOjc1NjhiNmRhLTlkMzctNDZjYi04ZjRmLWNhYjJlMTk2ZGIyMwo=`
 
 keyfile 是存储`access key`的文件路径，内容格式类似 `9b918f99-29b5-4e99-8c4d-aaba19271111:7568b6da-9d37-46cb-8f4f-cab2e196db23`
+
+## 许可证
+
+Copyright (c) 2014-2026 FIT2CLOUD, All rights reserved.
+
+本项目基于 GNU General Public License version 3（GPLv3）许可，与 [JumpServer 主仓库](https://github.com/jumpserver/jumpserver)一致。完整许可文本请参阅 [LICENSE](LICENSE)。
