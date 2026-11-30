@@ -69,9 +69,10 @@ var rootCmd = &cobra.Command{
 			ok bool
 		)
 		if sid == "" {
-			if sid, ok = common.ParseSessionID(replayPath); !ok {
+			var parseErr error
+			if sid, parseErr = util.ParseSessionID(replayPath); parseErr != nil {
 				msg := fmt.Sprintf("无合法的会话ID: %s", replayPath)
-				common.ReturnErrorMsg(msg, err)
+				common.ReturnErrorMsg(msg, parseErr)
 				return
 			}
 		}
